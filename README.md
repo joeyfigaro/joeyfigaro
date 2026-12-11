@@ -25,7 +25,7 @@
 
 ## Notable Achievements
 - Helped develop one of the first known React custom renderers
-- Launched one of the world's first embedded React mini-applications within a larger React/Django application
+- Helped build one of the world's first embedded React mini-applications within a larger React/Django application
 
 ## Notable Projects & Contributions
 - [Tourmaline](https://tourmaline.dev) generative artwork platform for content-creators and engineers
