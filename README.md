@@ -15,7 +15,7 @@
         </div>
       </td>
       <td align="center" width="40%">
-        <img src="https://github-stats-extended.vercel.app/api?username=joeyfigaro&rank_icon=percentile&hide_title=true&theme=codeSTACKr" />
+        <img src="https://stats-badge.vercel.app/file.svg" />
       </td>
     </tr>
   </tbody>
