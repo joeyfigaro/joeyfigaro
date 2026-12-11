@@ -47,6 +47,7 @@
 - [Headroom](https://github.com/headroomlabs-ai/headroom) + [RTK](https://www.rtk-ai.app/) for token reductions
 - [Ollama](https://ollama.com/) + [Hugging Face](https://huggingface.co) for managing and running local models
 - [GenieX (QAIRT + llama.cpp)](https://aihub.qualcomm.com/geniex) for running local models
+- [LiteLLM](https://www.litellm.ai/) + [Chroma](https://www.trychroma.com/) + [LlamaIndex](https://www.llamaindex.ai/) + [Langfuse](https://langfuse.com/) for building Agent OS systems
 
 ## 🧑🏻‍💻 Current Side Projects
   - [Big Bambino](https://modrinth.com/mod/big-bambino) Kid-friendly baseball PvP mod for Minecraft 26.3 `PLAYTESTING`
