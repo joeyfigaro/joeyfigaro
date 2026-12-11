@@ -1,5 +1,5 @@
 <h1 align="center">Hallo! :wave: Ik ben Joey Figaro</h1> 
-<h4 align="center">I'm a Product Engineer, Tinkerer, and Co-Founder</h4>
+<h4 align="center">I'm a Product Engineer and Polyglot Maker</h4>
 
 <table>
   <tbody>
