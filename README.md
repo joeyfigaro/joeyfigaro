@@ -106,11 +106,11 @@
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
-2. ❗ Opened issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
-3. ❗ Opened issue [#12](https://github.com/datarootsio/github-stats-card/issues/12) in [datarootsio/github-stats-card](https://github.com/datarootsio/github-stats-card)
-4. ❗ Opened issue [#18](https://github.com/ChrisRodStar/Mello-Tv/issues/18) in [ChrisRodStar/Mello-Tv](https://github.com/ChrisRodStar/Mello-Tv)
-5. ❗ Opened issue [#137](https://github.com/Vincentwei1021/video-shotcraft/issues/137) in [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
+1. 🗣 Commented on [#1](https://github.com/syuchua/erebus/issues/1#issuecomment-7885043795) in [syuchua/erebus](https://github.com/syuchua/erebus)
+2. 🔒 Closed issue [#1](https://github.com/syuchua/erebus/issues/1) in [syuchua/erebus](https://github.com/syuchua/erebus)
+3. ❗ Opened issue [#1](https://github.com/syuchua/erebus/issues/1) in [syuchua/erebus](https://github.com/syuchua/erebus)
+4. ℹ️ Labeled issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
+5. ❗ Opened issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
 <!--END_SECTION:activity-->
 
 ### Experience
