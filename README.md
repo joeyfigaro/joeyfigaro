@@ -106,11 +106,11 @@
 
 ### Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1](https://github.com/syuchua/erebus/issues/1#issuecomment-7885043795) in [syuchua/erebus](https://github.com/syuchua/erebus)
-2. 🔒 Closed issue [#1](https://github.com/syuchua/erebus/issues/1) in [syuchua/erebus](https://github.com/syuchua/erebus)
-3. ❗ Opened issue [#1](https://github.com/syuchua/erebus/issues/1) in [syuchua/erebus](https://github.com/syuchua/erebus)
-4. ℹ️ Labeled issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
-5. ❗ Opened issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
+1. 🗣 Commented on [#2271](https://github.com/exo-explore/exo/issues/2271#issuecomment-8119781261) in [exo-explore/exo](https://github.com/exo-explore/exo)
+2. 🗣 Commented on [#1](https://github.com/syuchua/erebus/issues/1#issuecomment-7885043795) in [syuchua/erebus](https://github.com/syuchua/erebus)
+3. 🔒 Closed issue [#1](https://github.com/syuchua/erebus/issues/1) in [syuchua/erebus](https://github.com/syuchua/erebus)
+4. ❗ Opened issue [#1](https://github.com/syuchua/erebus/issues/1) in [syuchua/erebus](https://github.com/syuchua/erebus)
+5. ℹ️ Labeled issue [#18348](https://github.com/activepieces/activepieces/issues/18348) in [activepieces/activepieces](https://github.com/activepieces/activepieces)
 <!--END_SECTION:activity-->
 
 ### Experience
